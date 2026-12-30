@@ -43,6 +43,14 @@ class Tests(unittest.TestCase):
                 self.assertEqual(client.post("/v1/analyze", content=payload, headers=headers).status_code, status)
             self.assertEqual(client.post("/v1/analyze", json={}).status_code, 415)
 
+    def test_web_origins(self):
+        with TestClient(app) as client:
+            for origin, code in [("https://clxiu.github.io",200), ("https://example.org",400)]:
+                response = client.options("/v1/analyze", headers={
+                    "Origin":origin, "Access-Control-Request-Method":"POST",
+                    "Access-Control-Request-Headers":"content-type"})
+                self.assertEqual(response.status_code,code)
+
     def test_landmark_thresholds(self):
         scores = [0.0]*(len(LABELS)+1+len(LANDMARKS))
         scores[0] = 0.25

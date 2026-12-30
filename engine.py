@@ -29,6 +29,7 @@ def session():
                 raise RuntimeError("Unexpected model checksum")
         config = ort.SessionOptions()
         config.intra_op_num_threads = 2
+        config.enable_cpu_mem_arena = False
         _session = ort.InferenceSession(str(MODEL), config, providers=["CPUExecutionProvider"])
     return _session
 
