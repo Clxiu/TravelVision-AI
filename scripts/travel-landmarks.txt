@@ -1,0 +1,77 @@
+Sydney Opera House|Sydney|Australia
+Sydney Harbour Bridge|Sydney|Australia
+Flinders Street Station|Melbourne|Australia
+Federation Square|Melbourne|Australia
+Australian Parliament House|Canberra|Australia
+Story Bridge|Brisbane|Australia
+Sky Tower Auckland|Auckland|New Zealand
+Beehive Parliament Wellington|Wellington|New Zealand
+Forbidden City|Beijing|China
+Great Wall at Badaling|Beijing|China
+Temple of Heaven|Beijing|China
+Bird's Nest National Stadium|Beijing|China
+Tiananmen Gate|Beijing|China
+Oriental Pearl Tower|Shanghai|China
+Shanghai Tower and Pudong skyline|Shanghai|China
+The Bund Shanghai|Shanghai|China
+Canton Tower|Guangzhou|China
+Petronas Twin Towers|Kuala Lumpur|Malaysia
+Marina Bay Sands|Singapore|Singapore
+Merlion statue|Singapore|Singapore
+Taipei 101|Taipei|Taiwan
+Tokyo Tower|Tokyo|Japan
+Tokyo Skytree|Tokyo|Japan
+Sensoji Temple|Tokyo|Japan
+Kinkakuji Golden Pavilion|Kyoto|Japan
+Fushimi Inari torii gates|Kyoto|Japan
+Osaka Castle|Osaka|Japan
+Gyeongbokgung Palace|Seoul|South Korea
+N Seoul Tower|Seoul|South Korea
+Wat Arun|Bangkok|Thailand
+Grand Palace Bangkok|Bangkok|Thailand
+Taj Mahal|Agra|India
+Gateway of India|Mumbai|India
+Burj Khalifa|Dubai|United Arab Emirates
+Burj Al Arab|Dubai|United Arab Emirates
+Sheikh Zayed Grand Mosque|Abu Dhabi|United Arab Emirates
+Hagia Sophia|Istanbul|Turkey
+Blue Mosque Istanbul|Istanbul|Turkey
+Galata Tower|Istanbul|Turkey
+Eiffel Tower|Paris|France
+Arc de Triomphe|Paris|France
+Louvre glass pyramid|Paris|France
+Notre Dame Cathedral Paris|Paris|France
+Sacré-Cœur Basilica Paris|Paris|France
+Big Ben and Westminster Palace|London|United Kingdom
+Tower Bridge London|London|United Kingdom
+London Eye|London|United Kingdom
+Buckingham Palace|London|United Kingdom
+The Shard London|London|United Kingdom
+Edinburgh Castle|Edinburgh|United Kingdom
+Rome Colosseum|Rome|Italy
+Trevi Fountain|Rome|Italy
+Pantheon Rome|Rome|Italy
+Florence Cathedral Duomo|Florence|Italy
+Milan Cathedral|Milan|Italy
+Rialto Bridge|Venice|Italy
+Leaning Tower of Pisa|Pisa|Italy
+Sagrada Familia|Barcelona|Spain
+Casa Batlló|Barcelona|Spain
+Brandenburg Gate|Berlin|Germany
+Reichstag Building|Berlin|Germany
+Acropolis Parthenon|Athens|Greece
+Charles Bridge Prague|Prague|Czech Republic
+Hungarian Parliament Building|Budapest|Hungary
+Saint Basil's Cathedral|Moscow|Russia
+Statue of Liberty|New York|United States of America
+Empire State Building|New York|United States of America
+Brooklyn Bridge|New York|United States of America
+One World Trade Center|New York|United States of America
+Golden Gate Bridge|San Francisco|United States of America
+Space Needle|Seattle|United States of America
+Cloud Gate Chicago|Chicago|United States of America
+White House Washington DC|Washington, D.C.|United States of America
+US Capitol Building|Washington, D.C.|United States of America
+Lincoln Memorial|Washington, D.C.|United States of America
+CN Tower Toronto|Toronto|Canada
+Christ the Redeemer Rio|Rio de Janeiro|Brazil
